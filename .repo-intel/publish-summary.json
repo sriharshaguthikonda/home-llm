@@ -1,0 +1,95 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/home-llm",
+    "generatedAt":  "2026-06-01T06:05:27.0064778Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  12,
+    "totalBytes":  25434591,
+    "maps":  [
+                 {
+                     "name":  "develop",
+                     "ref":  "refs/remotes/origin/develop",
+                     "commit":  "fdd80a6a324a92b0f585c4d868e96bf92cfa269b",
+                     "path":  ".repo-intel/branches/remote-origin/develop__fdd80a6a324a/repo-map-full.json",
+                     "bytes":  1675409
+                 },
+                 {
+                     "name":  "develop",
+                     "ref":  "refs/remotes/upstream/develop",
+                     "commit":  "ccb34cc5f7c4236585a77bd26b70073b2893b023",
+                     "path":  ".repo-intel/branches/remote-upstream/develop__ccb34cc5f7c4/repo-map-full.json",
+                     "bytes":  2722163
+                 },
+                 {
+                     "name":  "feature/agents-and-tools",
+                     "ref":  "refs/remotes/upstream/feature/agents-and-tools",
+                     "commit":  "1e79426f1a39557600615f95112cde12127bf147",
+                     "path":  ".repo-intel/branches/remote-upstream/feature-agents-and-tools__1e79426f1a39/repo-map-full.json",
+                     "bytes":  1718545
+                 },
+                 {
+                     "name":  "feature/polish-dataset",
+                     "ref":  "refs/remotes/upstream/feature/polish-dataset",
+                     "commit":  "d601f06fc86be52a62b5ae63d08ae49c8f2b139e",
+                     "path":  ".repo-intel/branches/remote-upstream/feature-polish-dataset__d601f06fc86b/repo-map-full.json",
+                     "bytes":  1624993
+                 },
+                 {
+                     "name":  "main",
+                     "ref":  "refs/remotes/upstream/main",
+                     "commit":  "dacaf3e49d6430fecf3849bad50857b79122fe2b",
+                     "path":  ".repo-intel/branches/remote-upstream/main__dacaf3e49d64/repo-map-full.json",
+                     "bytes":  2714178
+                 },
+                 {
+                     "name":  "release/v0.3.11",
+                     "ref":  "refs/remotes/upstream/release/v0.3.11",
+                     "commit":  "fc49f61a49d84dd3d635b97a79ff1e66b1d2ce2b",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-3-11__fc49f61a49d8/repo-map-full.json",
+                     "bytes":  1702902
+                 },
+                 {
+                     "name":  "release/v0.4.2",
+                     "ref":  "refs/remotes/upstream/release/v0.4.2",
+                     "commit":  "4c678726d47f75599ef1e12afeebe225101bc119",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-2__4c678726d47f/repo-map-full.json",
+                     "bytes":  1727486
+                 },
+                 {
+                     "name":  "release/v0.4.3",
+                     "ref":  "refs/remotes/upstream/release/v0.4.3",
+                     "commit":  "08d3c6d2ee03b244e73c511b2aed85ed15c4c426",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-3__08d3c6d2ee03/repo-map-full.json",
+                     "bytes":  1743911
+                 },
+                 {
+                     "name":  "release/v0.4.5",
+                     "ref":  "refs/remotes/upstream/release/v0.4.5",
+                     "commit":  "3b159178fb9081b208f449272d500b1a276e78a3",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-5__3b159178fb90/repo-map-full.json",
+                     "bytes":  1768762
+                 },
+                 {
+                     "name":  "release/v0.4.6",
+                     "ref":  "refs/remotes/upstream/release/v0.4.6",
+                     "commit":  "77fd4b63bbacdf8bd145617347be812ba8c81c11",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-6__77fd4b63bbac/repo-map-full.json",
+                     "bytes":  2615966
+                 },
+                 {
+                     "name":  "release/v0.4.7",
+                     "ref":  "refs/remotes/upstream/release/v0.4.7",
+                     "commit":  "193dad2e9b20c90f5130820a38d4b5949106769b",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-7__193dad2e9b20/repo-map-full.json",
+                     "bytes":  2664350
+                 },
+                 {
+                     "name":  "release/v0.4.8",
+                     "ref":  "refs/remotes/upstream/release/v0.4.8",
+                     "commit":  "f1f6541276b50ba24978c93251ef9ef819c2f402",
+                     "path":  ".repo-intel/branches/remote-upstream/release-v0-4-8__f1f6541276b5/repo-map-full.json",
+                     "bytes":  2714188
+                 }
+             ]
+}
